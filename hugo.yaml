@@ -1,6 +1,6 @@
-baseURL: "https://hugo-profile.netlify.app"
-languageCode: "en-us"
-title: "Hugo Profile"
+baseURL: "https://yvanisab.github.io/"
+languageCode: "fr-fr"
+title: "Portfolio de Yvan Isableu"
 theme: hugo-profile
 
 outputs:
@@ -30,15 +30,15 @@ markup:
 
 Menus:
   main:
-    - identifier: blog
-      name: Blog
-      title: Blog posts
-      url: /blogs
+    - identifier: AP
+      name: AP et Projets
+      title: AP et Projets
+      url: /projets/
       weight: 1
-    - identifier: gallery
-      name: Gallery
-      title: Blog posts
-      url: /gallery
+    - identifier: Stages
+      name: Stages
+      title: Stages
+      url: /stages/
       weight: 2
     #Dropdown menu
     # - identifier: dropdown
@@ -59,10 +59,10 @@ Menus:
     #   weight: 2
 
 params:
-  title: "Hugo Profile"
-  description: Text about my cool site
+  title: "Yvan Isableu"
+  description: Text about my site
   # staticPath: ""  # The path to serve the static files from
-  favicon: "/fav.png"
+  favicon: "/icone.png"
 
   # Whether to serve bootstrap css and js files from CDN or not. Can be set to true, "css" or "js" to choose between
   # serving both, only the css, or only the js files through the CDN. Any other value will make so that CDN is not used.
@@ -115,7 +115,7 @@ params:
     align: ms-auto # Left: ms-auto | center: mx-auto | right: me-auto | Default: ms-auto
     # brandLogo: "/logo.png" # Logo for the brand | default is the favicon variable
     # showBrandLogo: false # Show brand logo in nav bar | default is true
-    brandName: "Hugo Profile" # Brand name for the brand | default is the title variable
+    brandName: "Yvan Isableu" # Brand name for the brand | default is the title variable
     disableSearch: false
     # searchPlaceholder: "Search"
     stickyNavBar:
@@ -133,17 +133,17 @@ params:
   # Hero
   hero:
     enable: true
-    intro: "Hi, my name is"
-    title: "Isabella."
-    subtitle: "I build things for the web"
-    content: "A passionate web app developer. I tend to make use of modern web technologies to build websites that look great, feel fantastic, and function correctly."
+    intro: "Bonjour, je m'appelle"
+    title: "Yvan"
+    subtitle: "Voici mon portfolio"
+    content: "Je suis un étudiant en BTS S.I.O. option SISR"
     image: /images/hero.svg
     bottomImage:
       enable: true
     # roundImage: true # Make hero image circular | default false
     button:
       enable: true
-      name: "Resume"
+      name: "Mon CV"
       url: "#"
       download: true
       newPage: false
@@ -163,19 +163,22 @@ params:
     title: "About Me"
     image: "/images/me.png"
     content: |-
-      I am a software developer with a passion for web development. I have a background in computer science and mathematics, and I have a strong interest in the intersection of technology and art. I am currently working as a software developer at [example org.](https://example.com) in San Francisco, CA.
-
-      I am currently working on a project that will be used to help people find the best way to get around the city.
+      Je suis étudiant en informatique avec une formation en informatique et en mathématiques, et un intérêt particulier pour les réseaux et l’administration systèmes. 
+      
+      Dans le cadre de ma formation, j’ai travaillé sur Windows Server et Active Directory, notamment l’installation et la configuration d’un contrôleur de domaine, la gestion des utilisateurs et des groupes, ainsi que la mise en place de stratégies de groupe (GPO). 
+      
+      J’ai également étudié et mis en pratique en environnement pédagogique la configuration du service DNS au sein d’un domaine, ainsi que la gestion des permissions et des politiques de sécurité.
+      
     skills:
       enable: true
-      title: "Here are a few technologies I've been working with recently:"
+      title: "Voici quelques applications avec lesquelles j'ai travaillé récemment :"
       items:
         - "HTML"
         - "CSS"
-        - "JavaScript"
-        - "React"
-        - "Node"
-        - "Express"
+        - "MySQL"
+        - "Visual Studio Code"
+        - "VirtualBox"
+        - "Microsoft Office"
 
   # Experience
   experience:
@@ -263,39 +266,34 @@ params:
     # title: "Custom Name"
     index: false
     items:
-      - title: "Master of Business Administration"
+      - title: "BTS Services Informatiques aux Organisations"
         school:
-          name: "University of California, Berkeley"
-          url: "https://example.org"
-        date: "2013 - 2015"
-        GPA: "3.8 out of 5.0"
+          name: "LPO Edme Bouchardon"
+          url: "https://lyc-bouchardon.monbureaunumerique.fr/"
+        date: "2025 - "
+        GPA: ""
         content: |-
-          Extracurricular Activities
-            - Lorem ipsum dolor sit amet consectetur adipisicing elit.
-            - Tempora esse, eaque delectus nulla quo doloribus itaque expedita alias natus optio totam maxime nihil excepturi velit a animi laborum hic similique.
-      - title: "Bachelor of Science in Computer Science"
+          Activités extrascolaires
+            - Pratique du football, participation à des tournois départementaux et régionaux, développement de l’esprit d’équipe et de la discipline.
+      - title: "Licence en informatique"
         school:
-          name: "Massachusetts Institute of Technology"
-          url: "https://example.org"
-        date: "2009 - 2013"
-        GPA: "3.9 out of 5.0"
+          name: "Université de Reims Champagne-Ardenne"
+          url: "https://ent.univ-reims.fr/"
+        date: "2024 - 2025"
+        GPA: ""
         content: |-
-          I Publiced two papers in the ACM SIGCHI Conference on Artificial Intelligence.
-          - [Fast and Accurate Object Detection with a Single Convolutional Neural Network](https://example.com)
-          - Face mask detection using a single convolutional neural network.
-
-          Extracurricular Activities
-            - Lorem ipsum dolor sit amet consectetur adipisicing elit.
-            - Tempora esse, eaque delectus nulla quo doloribus itaque expedita alias natus optio totam maxime nihil excepturi velit a animi laborum hic similique.
+          
         featuredLink:
-          enable: true
+          enable: false
           name: "My academic record"
           url: "https://example.com"
-      - title: "High School"
+      - title: "Lycée"
         school:
-          name: "Thomas Jefferson High School for Science and Technology."
+          name: "Blaise Pascal -Saint Dizier"
           url: "https://example.org"
-        GPA: "4.2 out of 5.0"
+        GPA: ""
+        content: Obtention du Baccalauréat série générale option Numérique et Science Informatique, Langue litterature et culture étrangère anglais 
+        
         featuredLink:
           enable: true
           url: "https://example.com"
@@ -324,7 +322,7 @@ params:
 
   # projects
   projects:
-    enable: true
+    enable: false
     # title: "Custom Name"
     items:
       - title: Hugo Profile
